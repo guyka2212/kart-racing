@@ -1,6 +1,6 @@
 # Kart Racing
 
-A free kart racing sim for Windows. Drive with a steering wheel, a controller, keyboard & mouse, or in VR.
+A chill, realistic karting game for Windows. Race with a wheel, controller or keyboard, or jump into the seat in VR. Free.
 
 **Website:** https://guyka2212.github.io/kart-racing/
 **Download:** [KartRacingSetup.exe](https://github.com/guyka2212/kart-racing/releases/latest/download/KartRacingSetup.exe) (Windows 10/11, 64-bit)
